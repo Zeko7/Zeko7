@@ -254,7 +254,7 @@ ${pageHero(t.contact.label, t.contact.title, tx(t, t.contact.intro))}
         <div class="chips">${t.contact.serviceOptions.map((s) => `<label class="chip"><input type="checkbox" name="services" value="${esc(s)}"><span>${s}</span></label>`).join('')}</div>
       </fieldset>
       <fieldset><legend>${t.contact.fields.budget}</legend>
-        <div class="chips">${t.contact.budgets.map((s) => `<label class="chip"><input type="radio" name="budget" value="${esc(s)}"><span dir="ltr">${s}</span></label>`).join('')}</div>
+        <div class="chips">${t.contact.budgets.map((s) => `<label class="chip"><input type="radio" name="budget" value="${esc(s)}"><span>${tx(t, s)}</span></label>`).join('')}</div>
       </fieldset>
       <label><span>${t.contact.fields.message}</span><textarea name="message" rows="4"></textarea></label>
       <button class="btn btn--primary btn--block" type="submit">${icon('wa')} ${t.contact.fields.submit}</button>
