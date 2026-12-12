@@ -10,8 +10,8 @@ export const site = {
   instagram: 'https://www.instagram.com/alphaagy/',
   // اترك الفيديو فارغاً لحين تجهيز الـ Showreel (MP4، 10-15 ثانية، أقل من 6MB).
   showreel: '',
-  // TODO: تأكيد قائمة العملاء المسموح عرضها (مأخوذة من النموذج القديم + دولمانا).
-  clients: ['Chocolate Saray', 'Shawarma Land', 'Lamassu', 'Dolmana', 'Veloce', 'A2M', 'ستائر القمر', 'الورد', 'جرزات قمر'],
+  // قائمة العملاء كما أكدها زكريا (2026-12-12).
+  clients: ['لاماسو', 'شاورما لاند', 'سراي', 'دولمانا', 'سبايسي', 'الجندول', 'يمي كلاسك', 'بيتزا يمي', 'دينر بلص', 'لاند بلص', 'تطبيق طبيب'],
 };
 
 const ar = {
@@ -58,10 +58,10 @@ const ar = {
     filters: { all: 'الكل', reels: 'Reels', ads: 'حملات إعلانية', brand: 'هويات وتصاميم' },
     // TODO: استبدل بأعمال حقيقية (صورة أو فيديو لكل عمل).
     items: [
-      { cat: 'reels', title: 'Reels لمطعم', client: 'Dolmana' },
+      { cat: 'reels', title: 'Reels لمطعم', client: 'دولمانا' },
       { cat: 'ads', title: 'حملة مبيعات رمضان', client: 'عميل تجزئة' },
       { cat: 'brand', title: 'هوية بصرية كاملة', client: 'براند أزياء' },
-      { cat: 'reels', title: 'تصوير منتجات', client: 'Chocolate Saray' },
+      { cat: 'reels', title: 'تصوير منتجات', client: 'سراي' },
       { cat: 'ads', title: 'حملة رسائل واتساب', client: 'عيادة' },
       { cat: 'brand', title: 'تصميم تغليف', client: 'منتج غذائي' },
     ],
@@ -170,10 +170,10 @@ const en = {
     intro: 'Selected Reels, campaigns and identities we built for our clients.',
     filters: { all: 'All', reels: 'Reels', ads: 'Campaigns', brand: 'Branding' },
     items: [
-      { cat: 'reels', title: 'Restaurant Reels', client: 'Dolmana' },
+      { cat: 'reels', title: 'Restaurant Reels', client: 'دولمانا' },
       { cat: 'ads', title: 'Ramadan sales campaign', client: 'Retail client' },
       { cat: 'brand', title: 'Full brand identity', client: 'Fashion brand' },
-      { cat: 'reels', title: 'Product shoot', client: 'Chocolate Saray' },
+      { cat: 'reels', title: 'Product shoot', client: 'سراي' },
       { cat: 'ads', title: 'WhatsApp leads campaign', client: 'Clinic' },
       { cat: 'brand', title: 'Packaging design', client: 'Food product' },
     ],
