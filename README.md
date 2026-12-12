@@ -23,6 +23,7 @@ npm run dev   # يبني الموقع ويفتحه على http://localhost:8787
 | `/contact/` | ابدأ مشروعك (الفورم يرسل على واتساب) |
 
 ## النشر على Cloudflare Pages
+مشروع Pages اسمه `alpha` (رابط المعاينة: https://alpha-2qe.pages.dev) ويعيد النشر تلقائياً مع كل push.
 - Build command: `npm run build`
 - Output directory: `dist`
 - بعد ربط `alphaagy.com` بالمشروع: احذف Redirect Rule الخاص بالإنستغرام وسجلّي A الوهميين (`192.0.2.1`).
