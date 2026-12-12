@@ -170,10 +170,10 @@ const en = {
     intro: 'Selected Reels, campaigns and identities we built for our clients.',
     filters: { all: 'All', reels: 'Reels', ads: 'Campaigns', brand: 'Branding' },
     items: [
-      { cat: 'reels', title: 'Restaurant Reels', client: 'دولمانا' },
+      { cat: 'reels', title: 'Restaurant Reels', client: 'Dolmana' },
       { cat: 'ads', title: 'Ramadan sales campaign', client: 'Retail client' },
       { cat: 'brand', title: 'Full brand identity', client: 'Fashion brand' },
-      { cat: 'reels', title: 'Product shoot', client: 'سراي' },
+      { cat: 'reels', title: 'Product shoot', client: 'Saray' },
       { cat: 'ads', title: 'WhatsApp leads campaign', client: 'Clinic' },
       { cat: 'brand', title: 'Packaging design', client: 'Food product' },
     ],
