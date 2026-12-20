@@ -1,16 +1,21 @@
-## Hi there 👋
+# Zakaria Al-Uraiby | زكريا العريبي
 
-<!--
-**Zeko7/Zeko7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [Alpha Agency](https://github.com/alphaagy) · Media Buyer · Digital Marketing Strategist
 
-Here are some ideas to get you started:
+مؤسس وكالة ألفا · Media Buyer · استراتيجي تسويق رقمي
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Iraq, Mosul
+
+## What I build | ماذا أبني
+
+Open-source, Arabic-first AI skills for marketers and business owners: [alphaagy/skills](https://github.com/alphaagy/skills)
+
+مهارات ذكاء اصطناعي عربية مفتوحة المصدر للمسوّقين وأصحاب الأعمال.
+
+## Focus | تخصصي
+
+Performance marketing (Meta Ads) · ROAS, CPA, CTR · Scaling and A/B testing · Video editing and color grading
+
+## Links | روابط
+
+Organization: [@alphaagy](https://github.com/alphaagy) · Website: https://alphaagy.com
